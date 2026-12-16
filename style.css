@@ -49,23 +49,12 @@ nav .logo span{color:var(--blue)}
 .stack span{background:var(--soft);border-radius:999px;padding:.15rem .7rem;font-size:.85rem}
 .links{display:flex;flex-wrap:wrap;gap:.75rem}
 
-.shots{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
 .shots figure{margin:0;aspect-ratio:16/10;border-radius:10px;border:1px solid var(--line);overflow:hidden;background:var(--bg)}
 .shots figure.main{grid-column:1/-1}
 .shots img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;cursor:zoom-in;transition:transform .3s}
 .shots figure:hover img{transform:scale(1.02)}
 
-/* Recreación de la portada de Wallafood */
-.mock{aspect-ratio:auto!important;background:#fff!important;color:#253238;font-family:Arial,sans-serif;display:flex;flex-direction:column}
-.mock img{cursor:default;transform:none!important}
-.mock-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 1rem;border-bottom:1px solid #d1dbe0;font-size:.8rem}
-.mock-bar img{width:110px;height:auto;margin-right:auto}
-.mock-banner{background:#85FFD3;display:grid;grid-template-columns:1fr 1.2fr;align-items:center}
-.mock-banner p{margin:0;padding:1rem;font-size:1.15rem;line-height:1.25;color:#015354}
-.mock-banner img{height:130px;object-fit:cover}
-.mock-products{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;padding:.9rem;background:#ECEFF1}
-.mock-products div{background:#fff;border-radius:10px;padding:.5rem;text-align:center;font-size:.75rem;color:#607d8b}
-.mock-products img{height:90px;object-fit:contain}
 
 .exp{display:grid;gap:1rem}
 .job{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.2rem 1.4rem;display:grid;grid-template-columns:150px 1fr;gap:1rem}

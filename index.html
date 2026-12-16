@@ -47,8 +47,9 @@
     <article class="project">
       <div class="shots">
         <figure class="main"><img src="img/kanflow-landing.png" alt="Página de inicio de KanFlow con el tablero Kanban de ejemplo" loading="lazy"></figure>
+        <figure><img src="img/kanflow-tablero.png" alt="Tablero Kanban de KanFlow con columnas Sin empezar, En curso, Finalizadas y Stopper" loading="lazy"></figure>
+        <figure><img src="img/kanflow-precios.png" alt="Sección de planes y precios de KanFlow" loading="lazy"></figure>
         <figure><img src="img/kanflow-admin.png" alt="Panel de administración de KanFlow con usuarios, tableros, tareas y reseñas" loading="lazy"></figure>
-        <figure><img src="img/kanflow-login.png" alt="Pantalla de inicio de sesión de KanFlow" loading="lazy"></figure>
       </div>
       <div class="info">
         <header>
@@ -69,18 +70,10 @@
 
     <article class="project">
       <div class="shots">
-        <figure class="main mock" aria-label="Vista de la página de inicio de Wallafood">
-          <div class="mock-bar"><img src="img/wallafood/logo.png" alt="Logo de Wallafood"><span>Carta</span><span>Pedir</span><span>Cuenta</span></div>
-          <div class="mock-banner">
-            <p>Las <strong>mejores pizzas</strong> de España te esperan</p>
-            <img src="img/wallafood/imagenbanner.png" alt="" loading="lazy">
-          </div>
-          <div class="mock-products">
-            <div><img src="img/wallafood/pizza1.png" alt="" loading="lazy"><span>Pizza</span></div>
-            <div><img src="img/wallafood/pizza3.png" alt="" loading="lazy"><span>Pizza</span></div>
-            <div><img src="img/wallafood/racion2.png" alt="" loading="lazy"><span>Ración</span></div>
-          </div>
-        </figure>
+        <figure class="main"><img src="img/wallafood/wallafood-inicio.png" alt="Página de inicio de Wallafood con el banner y las pizzas destacadas" loading="lazy"></figure>
+        <figure><img src="img/wallafood/wallafood-carta.png" alt="Carta de Wallafood con filtros por categoría y productos" loading="lazy"></figure>
+        <figure><img src="img/wallafood/wallafood-pedir.png" alt="Resumen del pedido con cantidades, subtotales y total" loading="lazy"></figure>
+        <figure><img src="img/wallafood/wallafood-admin.png" alt="Panel de administración de Wallafood con el CRUD de usuarios, pedidos y productos" loading="lazy"></figure>
       </div>
       <div class="info">
         <header>
@@ -144,7 +137,7 @@
 <dialog id="zoom"><img alt=""></dialog>
 <script>
 const dlg = document.getElementById('zoom');
-document.querySelectorAll('.shots figure:not(.mock) img').forEach(img => {
+document.querySelectorAll('.shots img').forEach(img => {
   img.addEventListener('click', () => { const z = dlg.querySelector('img'); z.src = img.src; z.alt = img.alt; dlg.showModal(); });
 });
 dlg.addEventListener('click', () => dlg.close());
